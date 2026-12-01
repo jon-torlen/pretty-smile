@@ -1,0 +1,20 @@
+{
+  "name": "Pretty Smile",
+  "title": "Pretty Smile | Dental Clinic & Smile Studio",
+  "menu": [
+    { "label": "Home", "href": "index-5.html" },
+    {
+      "label": "About Us",
+      "href": "about.html",
+      "submenu": [
+        { "label": "404", "href": "404.html" },
+        { "label": "FAQ's", "href": "faqs.html" },
+        { "label": "Gallery", "href": "gallery.html" },
+        { "label": "testimonials", "href": "testimonials.html" }
+      ]
+    },
+    { "label": "Services", "href": "service.html" },
+    { "label": "Contact Us", "href": "contact.html" },
+    { "label": "book appointment", "href": "contact.html#contact-form", "highlighted": true }
+  ]
+}

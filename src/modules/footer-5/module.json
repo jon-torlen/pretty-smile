@@ -1,0 +1,8 @@
+{
+  "id": "footer-5",
+  "label": "Footer",
+  "version": "1.0.0",
+  "group": "layout",
+  "source": "service-single.html",
+  "description": "Sección clonada desde service-single.html (markup byte-exacto)."
+}

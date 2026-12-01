@@ -1,0 +1,12 @@
+{
+  "id": "contact-form",
+  "label": "Contact Form",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "contact.html",
+  "description": "Formulario de contacto con selector de servicio y handler propio (localStorage + endpoint configurable). Parte 2.",
+  "assets": {
+    "css": ["css/contact-form.css"],
+    "js": ["js/contact-form.js"]
+  }
+}

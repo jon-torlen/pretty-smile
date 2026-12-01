@@ -1,0 +1,8 @@
+{
+  "id": "page-header-10",
+  "label": "Page Header",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "service.html",
+  "description": "Sección clonada desde service.html (markup byte-exacto)."
+}

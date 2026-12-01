@@ -1,0 +1,8 @@
+{
+  "id": "footer-6",
+  "label": "Footer",
+  "version": "1.0.0",
+  "group": "layout",
+  "source": "testimonials.html",
+  "description": "Sección clonada desde testimonials.html (markup byte-exacto)."
+}

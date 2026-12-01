@@ -1,0 +1,8 @@
+{
+  "id": "team-details-section",
+  "label": "Team Details Section",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "team-single.html",
+  "description": "Sección clonada desde team-single.html (markup byte-exacto)."
+}

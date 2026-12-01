@@ -1,0 +1,10 @@
+{
+  "id": "header",
+  "label": "Header",
+  "version": "1.0.0",
+  "group": "layout",
+  "source": "404.html",
+  "description": "Cabecera compartida por las 19 páginas. Markup byte-exacto salvo el menú: se genera desde src/data/site.json (ver desviaciones en specs.md/qa.md).",
+  "overrides": ["menu"],
+  "slots": ["header-actions (lo inyecta el módulo theme-controls cuando está activo)"]
+}

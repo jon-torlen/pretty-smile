@@ -1,0 +1,10 @@
+/* Parte 2 — logo de la marca en la pantalla de carga (módulo preloader) */
+.preloader .loading{
+    display:none;
+}
+#loading-icon img{
+    max-width:150px;
+    width:auto;
+    height:auto;
+    display:block;
+}

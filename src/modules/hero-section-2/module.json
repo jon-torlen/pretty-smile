@@ -1,0 +1,8 @@
+{
+  "id": "hero-section-2",
+  "label": "Hero Section",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "index-3.html",
+  "description": "Sección clonada desde index-3.html (markup byte-exacto)."
+}

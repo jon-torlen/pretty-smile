@@ -1,0 +1,13 @@
+{
+  "name": "pretty-smile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clon modular del template Dentaire (Awaiken). Parte 1: clon exacto, Parte 2: rebranding.",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "qa": "node tools/qa-check.mjs",
+    "mirror": "node tools/mirror.mjs",
+    "extract": "node tools/extract.mjs"
+  }
+}

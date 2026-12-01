@@ -1,0 +1,8 @@
+{
+  "id": "our-team",
+  "label": "Our Team",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "about.html",
+  "description": "Sección clonada desde about.html (markup byte-exacto)."
+}

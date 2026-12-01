@@ -1,0 +1,8 @@
+{
+  "id": "page-header-8",
+  "label": "Page Header",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "gallery.html",
+  "description": "Sección clonada desde gallery.html (markup byte-exacto)."
+}

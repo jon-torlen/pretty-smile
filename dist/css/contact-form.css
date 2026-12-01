@@ -1,0 +1,9 @@
+/* Parte 2 — realimentación del formulario */
+.form-feedback{
+    margin-top:16px;
+    font-size:15px;
+    font-weight:500;
+    line-height:1.5;
+}
+.form-feedback.text-success{color:#1a8a5a}
+.form-feedback.text-danger{color:#d4574f}

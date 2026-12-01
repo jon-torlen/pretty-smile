@@ -1,0 +1,9 @@
+{
+  "id": "our-serviceds-section",
+  "label": "Our Serviceds Section",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "about.html",
+  "description": "Sección clonada desde about.html. Parte 2: fondo de visita a la clínica con parallax robusto.",
+  "assets": { "css": ["css/visit-clinic-fix.css"], "js": ["js/visit-clinic-parallax.js"] }
+}

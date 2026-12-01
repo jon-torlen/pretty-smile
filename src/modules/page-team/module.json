@@ -1,0 +1,8 @@
+{
+  "id": "page-team",
+  "label": "Page Team",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "team.html",
+  "description": "Sección clonada desde team.html (markup byte-exacto)."
+}

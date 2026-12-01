@@ -1,0 +1,14 @@
+/* Parte 2 — visita a la clínica: fondo siempre cubierto + parallax sin huecos.
+   Se sustituye background-attachment: fixed (falla en fullPage/iframes/móvil)
+   por una imagen sobredimensionada que se desplaza dentro del contenedor. */
+.visit-clinic{
+    background-image:url('../images/visit-clinic-bg.jpg') !important;
+    background-repeat:no-repeat !important;
+    background-size:135% 135% !important;
+    background-attachment:scroll !important;
+    background-color:transparent !important;
+    overflow:hidden;
+}
+.visit-clinic::before{
+    background-color:rgba(14,56,76,.6) !important;
+}

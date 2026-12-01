@@ -1,0 +1,8 @@
+{
+  "id": "page-service-single",
+  "label": "Page Service Single",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "service-single.html",
+  "description": "Sección clonada desde service-single.html (markup byte-exacto)."
+}

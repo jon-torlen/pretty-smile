@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": { "en": "Home", "es": "Inicio" },
+    "about": { "en": "About Us", "es": "Nosotros" },
+    "services": { "en": "Services", "es": "Servicios" },
+    "contact": { "en": "Contact Us", "es": "Contáctanos" },
+    "book": { "en": "Book Appointment", "es": "Reservar Cita" }
+  },
+  "header": {
+    "reserve": { "en": "Reserve a Slot", "es": "Reserva un Horario" }
+  },
+  "cta": {
+    "looking_for_oral_care": { "en": "Looking for Oral Care?", "es": "Buscando Cuidado Oral?" },
+    "call_us": { "en": "Call us at (+01) 987 828 745", "es": "Llámanos al (+01) 987 828 745" },
+    "practice_hours": { "en": "Practice Hours", "es": "Horario de Atención" },
+    "hours_text": { "en": "Mon–Sat, 9:00 AM – 9:00 PM", "es": "Lun–Sáb, 9:00 AM – 9:00 PM" },
+    "schedule": { "en": "Schedule a Visit", "es": "Agenda una Cita" }
+  },
+  "footer": {
+    "about": {
+      "en": "Our practice aims to offer welcoming, attentive dentistry and the top standard of general, aesthetic and specialist oral therapies.",
+      "es": "Nuestra clínica busca ofrecer una odontología acogedora y atenta, con el más alto nivel de terapias orales generales, estéticas y especializadas."
+    },
+    "quick_title": { "en": "Handy Links", "es": "Enlaces Útiles" },
+    "quick": {
+      "home": { "en": "Home", "es": "Inicio" },
+      "who_we_are": { "en": "Who We Are", "es": "Quiénes Somos" },
+      "services": { "en": "Services", "es": "Servicios" },
+      "book_a_visit": { "en": "Book a Visit", "es": "Reservar una Visita" }
+    },
+    "social_title": { "en": "Social Channels", "es": "Canales Sociales" },
+    "social": {
+      "facebook": { "en": "Facebook", "es": "Facebook" },
+      "instagram": { "en": "Instagram", "es": "Instagram" },
+      "youtube": { "en": "YouTube", "es": "YouTube" },
+      "twitter": { "en": "Twitter", "es": "Twitter" }
+    },
+    "contact_title": { "en": "Get In Touch", "es": "Ponte en Contacto" },
+    "contact": {
+      "address": { "en": "248 King Street, San Francisco, CA 94107, USA", "es": "248 King Street, San Francisco, CA 94107, USA" },
+      "phone": { "en": "+(123) 698-5245", "es": "+(123) 698-5245" },
+      "email": { "en": "info@domain.com", "es": "info@domain.com" },
+      "hours": { "en": "Mon–Sat, 9:00 AM – 9:00 PM", "es": "Lun–Sáb, 9:00 AM – 9:00 PM" }
+    },
+    "copyright": { "en": "Copyright © {year} All rights reserved.", "es": "Copyright © {year} Todos los derechos reservados." }
+  },
+  "contact": {
+    "title": { "en": "Get In Touch", "es": "Ponte en Contacto" },
+    "choose_therapy": { "en": "Choose a Therapy", "es": "Elige una Terapia" },
+    "send": { "en": "Send Your Note", "es": "Enviar Mensaje" }
+  }
+}

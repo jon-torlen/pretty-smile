@@ -1,0 +1,8 @@
+{
+  "id": "page-contact",
+  "label": "Page Contact",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "contact.html",
+  "description": "Sección clonada desde contact.html (markup byte-exacto)."
+}

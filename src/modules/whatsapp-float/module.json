@@ -1,0 +1,11 @@
+{
+  "id": "whatsapp-float",
+  "label": "Botón flotante WhatsApp",
+  "version": "1.0.0",
+  "group": "feature",
+  "source": "Parte 2",
+  "description": "Botón flotante de WhatsApp (esquina inferior izquierda). Para desactivarlo: quitar 'whatsapp-float' de la lista de módulos de cada página.",
+  "assets": {
+    "css": ["css/whatsapp-float.css"]
+  }
+}

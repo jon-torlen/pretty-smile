@@ -1,0 +1,8 @@
+{
+  "id": "page-blog",
+  "label": "Page Blog",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "blog.html",
+  "description": "Sección clonada desde blog.html (markup byte-exacto)."
+}

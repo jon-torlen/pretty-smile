@@ -1,0 +1,8 @@
+{
+  "id": "page-header-3",
+  "label": "Page Header",
+  "version": "1.0.0",
+  "group": "section",
+  "source": "appointment.html",
+  "description": "Sección clonada desde appointment.html (markup byte-exacto)."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "back-to-top",
+  "label": "Volver arriba",
+  "version": "1.0.0",
+  "group": "feature",
+  "source": "Parte 2",
+  "description": "Botón fijo para volver al inicio. Para desactivarlo: quitar 'back-to-top' de la lista de módulos de cada página.",
+  "assets": {
+    "css": ["css/back-to-top.css"],
+    "js": ["js/back-to-top.js"]
+  }
+}

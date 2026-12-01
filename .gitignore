@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Agent / QA workflow docs (not part of the deliverable)
+memory.md
+qa.md
+specs.md
+
+# Reference mirrors & QA artifacts not needed in the repo
+reference/
+
+# Temp scripts / frames
+_tmp-*.js
+tour-frame-*.png

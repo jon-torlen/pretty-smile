@@ -1,0 +1,12 @@
+{
+  "id": "language-toggle",
+  "label": "Language Toggle",
+  "version": "1.0.0",
+  "group": "feature",
+  "source": "Parte 2",
+  "description": "Botón EN/ES con las traducciones de cada sección en src/data/translations.json. Para desactivarlo: quitar 'language-toggle' de la lista de módulos de cada página.",
+  "assets": {
+    "css": ["css/language-toggle.css"],
+    "js": ["js/language-toggle.js"]
+  }
+}
