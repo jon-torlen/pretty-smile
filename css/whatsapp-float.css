@@ -1,0 +1,30 @@
+/* Parte 2 — botón flotante de WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    left: 24px;
+    bottom: 24px;
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    font-size: 22px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.whatsapp-float:hover {
+    background: #1ebe5b;
+    transform: scale(1.06);
+}
+.whatsapp-float:focus-visible {
+    outline: 2px solid #25d366;
+    outline-offset: 2px;
+}
+@media (max-width: 991px) {
+    .whatsapp-float { left: 16px; bottom: 16px; width: 42px; height: 42px; }
+}

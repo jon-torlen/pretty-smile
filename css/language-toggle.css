@@ -1,0 +1,50 @@
+/* Parte 2 — botón EN/ES (módulo language-toggle) */
+.language-toggle{
+    position:absolute;
+    top:50%;
+    right:20px;
+    transform:translateY(-50%);
+    z-index:1020;
+}
+.lang-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:40px;
+    height:40px;
+    padding:0 14px;
+    border-radius:99px;
+    border:1px solid var(--accent-color);
+    background:transparent;
+    color:var(--accent-color);
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    cursor:pointer;
+    transition:all .3s ease-in-out;
+}
+.lang-btn:hover,
+.lang-btn:focus-visible{
+    background:var(--accent-color);
+    color:#fff;
+    outline:none;
+}
+.lang-btn:focus-visible{
+    outline:2px solid var(--accent-color);
+    outline-offset:2px;
+}
+@media (max-width:991px){
+    .language-toggle{
+        position:fixed;
+        top:92px;
+        right:16px;
+        transform:none;
+    }
+    .lang-btn{
+        min-width:36px;
+        height:36px;
+        padding:0 12px;
+        font-size:12px;
+    }
+}
